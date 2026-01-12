@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip3:*)",
+      "Bash(/Users/pissa/Library/Python/3.9/bin/streamlit run:*)",
+      "Bash(pkill:*)",
+      "Bash(STREAMLIT_SERVER_HEADLESS=true /Users/pissa/Library/Python/3.9/bin/streamlit run:*)",
+      "Bash(cd:*)",
+      "Bash(python3:*)",
+      "Bash(/Users/pissa/Library/Python/3.9/bin/streamlit:*)",
+      "Bash(ollama pull:*)",
+      "Bash(brew install:*)",
+      "Bash(ollama list:*)",
+      "Bash(ollama run:*)",
+      "Bash(curl:*)",
+      "Bash(timeout:*)",
+      "mcp__web-search-prime__webSearchPrime",
+      "Bash(echo:*)",
+      "Bash(pip show:*)",
+      "Bash(env:*)",
+      "Bash(STREAMLIT_SERVER_PORT=8501 STREAMLIT_SERVER_HEADLESS=true python3 -c \"\nimport sys\n# 模拟 Streamlit 环境中的导入\nfrom ai_engine import stream_chat\n\nmessages = [{''role'': ''user'', ''content'': ''你好''}]\napi_key = ''51946df68a84f3391ed6bbec16c2ebc.a2KrdNUM9MjC0mGf''\n\nresult = ''''\nfor chunk in stream_chat\\(messages, ''zhipuai'', api_key\\):\n    result += chunk\nprint\\(''结果:'', result[:50]\\)\n\")",
+      "Bash(unset:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
